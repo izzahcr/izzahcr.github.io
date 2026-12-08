@@ -4,44 +4,90 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nurul Izzah | SCST1133 E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <!-- Official UTM Faculty of Computing logo: keep original proportions and colours -->
-    <img src="images/logo-utm.png" alt="UTM Faculty of Computing Logo" width="180">
-    <h1>Nurul Izzah</h1>
-    <p>SCST1133 Data Engineering Ecosystem · Bachelor in Computer Science (Data Engineering) with Honours</p>
-    <nav>
-      <a href="#about">Profile</a>
-      <a href="#journey">Learning Journey</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflections</a>
-      <a href="#summary">Course Summary</a>
-      <a href="#sources">Sources</a>
-    </nav>
+
+  <!-- Sticky Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Nurul <span>Izzah</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">Profile</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#reflection">Reflections</a></li>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <header class="hero">
+    <div class="hero-container">
+      <!-- Official UTM logo: keep original proportions and colours -->
+      <div class="utm-logo-wrap">
+        <img src="images/logo-utm.png" alt="UTM Faculty of Computing Logo">
+      </div>
+      <br>
+      <span class="badge">SCST1133 · Data Engineering Ecosystem</span>
+      <h1>Nurul Izzah</h1>
+      <p class="hero-subtitle">Bachelor of Computer Science (Data Engineering) · UTM</p>
+      <p class="hero-bio">
+        Exploring data pipelines, interface prototyping, and responsible data practices through hands-on coursework and industry insights.
+      </p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">View Selected Work</a>
+        <a href="https://github.com/izzahcr" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+        <a href="https://www.linkedin.com/in/nurul-i-33b5aa3ab" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+      </div>
+    </div>
   </header>
 
-  <main>
+  <!-- Main Content Cards -->
+  <main class="main-container">
+
     <!-- Section A: Home and Professional Profile -->
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <img src="images/Gambar_Nurul Izzah.jpg" alt="Profile photo of Nurul Izzah" width="160">
-      <p>
-        Hello! I am Nurul Izzah, a computing student at Universiti Teknologi Malaysia interested in data engineering.
-        My current focus areas include data pipelines, interface prototyping, and responsible data practices.
-      </p>
-      <ul>
-        <li><strong>Programme:</strong> Bachelor of Computer Science (Data Engineering) · Year 1</li>
-        <li><strong>Skills &amp; Interests:</strong> GitHub, Markdown, Figma, Google Stitch, Data Engineering</li>
-        <li><strong>GitHub:</strong> <a href="[suspicious link removed]" target="_blank">[suspicious link removed]</a></li>
-        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nurul-i-33b5aa3ab" target="_blank">linkedin.com/in/nurul-i-33b5aa3ab</a></li>
-      </ul>
+    <section id="about" class="content-card">
+      <div class="card-header">
+        <h2>Professional Profile</h2>
+      </div>
+      <div class="profile-grid">
+        <img src="images/gambar-nurul-izzah.jpg" alt="Profile photo of Nurul Izzah" class="profile-photo">
+        <div class="profile-info">
+          <p>
+            Hello! I am Nurul Izzah, a computing student at Universiti Teknologi Malaysia interested in data engineering,
+            interactive prototyping, and building reliable data-driven systems.
+          </p>
+          <ul>
+            <li><strong>Programme:</strong> Bachelor in Computer Science (Data Engineering) with Honours· Year 1</li>
+            <li><strong>Skills &amp; Interests:</strong> GitHub, Markdown, Figma, Google Stitch, Data Engineering</li>
+            <li>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/izzahcr" target="_blank" rel="noopener noreferrer">
+                github.com/izzahcr
+              </a>
+            </li>
+            <li>
+              <strong>LinkedIn:</strong>
+              <a href="https://www.linkedin.com/in/nurul-i-33b5aa3ab" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/nurul-i-33b5aa3ab
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- Section B: Learning Journey -->
-    <section id="journey">
-      <h2>Learning Journey</h2>
+    <section id="journey" class="content-card">
+      <div class="card-header">
+        <h2>Learning Journey</h2>
+      </div>
       <p>My progress across the SCST1133 course themes:</p>
       <ul>
         <li><strong>Foundations &amp; Tools:</strong> Computing concepts, GitHub, Figma, Google Stitch, and Google Vids.</li>
@@ -52,43 +98,45 @@
     </section>
 
     <!-- Section C: Selected Work and Evidence -->
-    <section id="work">
-      <h2>Selected Work &amp; Evidence</h2>
+    <section id="work" class="content-card">
+      <div class="card-header">
+        <h2>Selected Work &amp; Evidence</h2>
+      </div>
 
-      <article>
+      <article class="artifact-item">
         <h3>Industry Talk</h3>
-        <!-- If your poster is an image (.png or .jpg) -->
-        <img src="images/industry-talk-poster.jpg" alt="Industry Talk Poster">
+        <img src="images/industry-talk-poster.jpg" alt="Industry Talk Poster" class="artifact-img">
         <p>
           <strong>Key Lessons &amp; Practice Connection:</strong> Summarise the main takeaways from the talk
           and explain how they connect to real-world data engineering practice.
         </p>
-        <!-- If your poster or notes are a PDF, link them from artifacts/ -->
         <p>
-          <a href="artifacts/industry-talk.pdf" target="_blank">View Industry Talk Notes / Report (PDF)</a>
+          <a href="artifacts/industry-talk.pdf" target="_blank" rel="noopener noreferrer">View Industry Talk Notes / Report (PDF)</a>
         </p>
       </article>
 
-      <article>
+      <article class="artifact-item">
         <h3>Design Thinking &amp; Figma Project</h3>
         <p>Describe the problem, your idea, your personal contribution, and link to your prototype.</p>
       </article>
 
-      <article>
+      <article class="artifact-item">
         <h3>Industry Visit</h3>
         <p>Include approved photographs, observations, report, and professional lessons.</p>
       </article>
 
-      <article>
+      <article class="artifact-item">
         <h3>Data Engineering Lifecycle Video &amp; Data Acquisition</h3>
         <p>Add your video link, storyboard/slides, dataset details, collection method, and data quality notes.</p>
       </article>
     </section>
 
     <!-- Section D: Reflection on Artifacts -->
-    <section id="reflection">
-      <h2>Reflection on Artifacts</h2>
-      <article>
+    <section id="reflection" class="content-card">
+      <div class="card-header">
+        <h2>Reflection on Artifacts</h2>
+      </div>
+      <article class="artifact-item">
         <h3>Topic 2 Digital Tools · CLO1 / CLO2</h3>
         <p>
           <strong>Contribution &amp; Purpose:</strong> Explain what you created and why.<br>
@@ -98,12 +146,14 @@
           <strong>Next Improvement:</strong> Identify one specific improvement or next step.
         </p>
       </article>
-      <!-- Repeat an <article> block for Industry Talk and other major artifacts -->
+      <!-- Repeat an <article class="artifact-item"> block for Industry Talk and other major artifacts -->
     </section>
 
     <!-- Section E: Course Learning Summary -->
-    <section id="summary">
-      <h2>Course Learning Summary</h2>
+    <section id="summary" class="content-card">
+      <div class="card-header">
+        <h2>Course Learning Summary</h2>
+      </div>
       <p>
         Summarise the knowledge and technical skills you gained in SCST1133, how the course changed your
         understanding of data engineering, and what areas you want to explore next.
@@ -111,18 +161,23 @@
     </section>
 
     <!-- Section F: Sources and Acknowledgements -->
-    <section id="sources">
-      <h2>Sources &amp; Acknowledgements</h2>
+    <section id="sources" class="content-card">
+      <div class="card-header">
+        <h2>Sources &amp; Acknowledgements</h2>
+      </div>
       <ul>
-        <li>Starter HTML and CSS structure adapted from the SCST1133 E-Portfolio Assignment guide.</li>
+        <li>E-Portfolio structure adapted from the SCST1133 Data Engineering E-Portfolio Assignment guide.</li>
         <li>Official UTM Faculty of Computing logo used without altering proportions or colours.</li>
+        <li>Typography loaded via Google Fonts (Plus Jakarta Sans).</li>
         <li>Credit any templates, images, or digital/AI tools (e.g., Google Stitch, AI assistants) that supported your work.</li>
       </ul>
     </section>
+
   </main>
 
   <footer>
     <p>© 2026 Nurul Izzah · SCST1133 Data Engineering Ecosystem</p>
   </footer>
+
 </body>
 </html>
