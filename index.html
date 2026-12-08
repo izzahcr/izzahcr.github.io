@@ -1,183 +1,224 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nurul Izzah | SCST1133 E-Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurul Izzah | SCST1133 Data Engineering E-Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- Sticky Navigation Bar -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="#" class="nav-logo">Nurul <span>Izzah</span></a>
-      <ul class="nav-links">
-        <li><a href="#about">Profile</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#reflection">Reflections</a></li>
-        <li><a href="#summary">Summary</a></li>
-        <li><a href="#sources">Sources</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- Hero Banner -->
-  <header class="hero">
-    <div class="hero-container">
-      <!-- Official UTM logo: keep original proportions and colours -->
-      <div class="utm-logo-wrap">
-        <img src="images/logo-utm.png" alt="UTM Faculty of Computing Logo">
-      </div>
-      <br>
-      <span class="badge">SCST1133 · Data Engineering Ecosystem</span>
-      <h1>Nurul Izzah</h1>
-      <p class="hero-subtitle">Bachelor of Computer Science (Data Engineering) · UTM</p>
-      <p class="hero-bio">
-        Exploring data pipelines, interface prototyping, and responsible data practices through hands-on coursework and industry insights.
-      </p>
-      <div class="hero-actions">
-        <a href="#work" class="btn btn-primary">View Selected Work</a>
-        <a href="https://github.com/izzahcr" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-        <a href="https://www.linkedin.com/in/nurul-i-33b5aa3ab" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main Content Cards -->
-  <main class="main-container">
-
-    <!-- Section A: Home and Professional Profile -->
-    <section id="about" class="content-card">
-      <div class="card-header">
-        <h2>Professional Profile</h2>
-      </div>
-      <div class="profile-grid">
-        <img src="images/gambar-nurul-izzah.jpg" alt="Profile photo of Nurul Izzah" class="profile-photo">
-        <div class="profile-info">
-          <p>
-            Hello! I am Nurul Izzah, a computing student at Universiti Teknologi Malaysia interested in data engineering,
-            interactive prototyping, and building reliable data-driven systems.
-          </p>
-          <ul>
-            <li><strong>Programme:</strong> Bachelor in Computer Science (Data Engineering) with Honours· Year 1</li>
-            <li><strong>Skills &amp; Interests:</strong> GitHub, Markdown, Figma, Google Stitch, Data Engineering</li>
-            <li>
-              <strong>GitHub:</strong>
-              <a href="https://github.com/izzahcr" target="_blank" rel="noopener noreferrer">
-                github.com/izzahcr
-              </a>
-            </li>
-            <li>
-              <strong>LinkedIn:</strong>
-              <a href="https://www.linkedin.com/in/nurul-i-33b5aa3ab" target="_blank" rel="noopener noreferrer">
-                linkedin.com/in/nurul-i-33b5aa3ab
-              </a>
-            </li>
-          </ul>
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <img src="images/logo-utm.png" alt="UTM Faculty of Computing Logo" class="nav-logo-img" onerror="this.style.display='none';">
+                <span class="nav-name">Nurul Izzah</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#artifacts">Work</a></li>
+                <li><a href="#reflections">Reflections</a></li>
+                <li><a href="#summary">Summary</a></li>
+                <li><a href="#acknowledgements">Sources</a></li>
+            </ul>
         </div>
-      </div>
-    </section>
+    </nav>
 
-    <!-- Section B: Learning Journey -->
-    <section id="journey" class="content-card">
-      <div class="card-header">
-        <h2>Learning Journey</h2>
-      </div>
-      <p>My progress across the SCST1133 course themes:</p>
-      <ul>
-        <li><strong>Foundations &amp; Tools:</strong> Computing concepts, GitHub, Figma, Google Stitch, and Google Vids.</li>
-        <li><strong>Data Landscape &amp; Ecosystem:</strong> Understanding data engineering roles, components, and collaboration.</li>
-        <li><strong>Lifecycle &amp; Acquisition:</strong> Data acquisition methods, quality checks, and workflow decisions.</li>
-        <li><strong>Responsibility &amp; Innovation:</strong> Data governance, ethics, and design thinking.</li>
-      </ul>
-    </section>
+    <!-- Left-Aligned Hero Header Banner -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-top-row">
+                <img src="images/logo-utm.png" alt="Official UTM Faculty of Computing Logo" class="hero-logo-img" onerror="this.style.display='none';">
+                <div>
+                    <span class="badge">SCST1133 · Session 2026/2027</span>
+                    <h1>Nurul Izzah</h1>
+                </div>
+            </div>
+            <p class="hero-subtitle">Data Engineering Ecosystem E-Portfolio</p>
+            <p class="hero-bio">Computing student exploring data pipelines, data acquisition, governance, and ethical data engineering practices.</p>
+            <div class="hero-actions">
+                <a href="#artifacts" class="btn btn-primary">Explore Artifacts</a>
+                <a href="#reflections" class="btn btn-secondary">Read Reflections</a>
+            </div>
+        </div>
+    </header>
 
-    <!-- Section C: Selected Work and Evidence -->
-    <section id="work" class="content-card">
-      <div class="card-header">
-        <h2>Selected Work &amp; Evidence</h2>
-      </div>
+    <!-- Main Content Container -->
+    <main class="main-container">
 
-      <article class="artifact-item">
-        <h3>Industry Talk</h3>
-        <img src="images/industry-talk-poster.jpg" alt="Industry Talk Poster" class="artifact-img">
-        <p>
-          <strong>Key Lessons &amp; Practice Connection:</strong> Summarise the main takeaways from the talk
-          and explain how they connect to real-world data engineering practice.
-        </p>
-        <p>
-          <a href="artifacts/industry-talk.pdf" target="_blank" rel="noopener noreferrer">View Industry Talk Notes / Report (PDF)</a>
-        </p>
-      </article>
+        <!-- 1. Home / Professional Profile -->
+        <section id="profile" class="content-card">
+            <div class="card-header">
+                <h2>Home &amp; Professional Profile</h2>
+            </div>
+            <div class="profile-layout">
+                <div class="profile-photo-box">
+                    <img src="images/gambar-nurul-izzah.jpg" alt="Profile photo of Nurul Izzah" class="profile-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <div class="image-fallback">
+                        Add photo at <code>images/gambar-nurul-izzah.jpg</code>
+                    </div>
+                </div>
+                <div class="profile-main">
+                    <h3>Nurul Izzah</h3>
+                    <p>I am a computing student at Universiti Teknologi Malaysia (UTM) interested in data engineering, data pipelines, and responsible data systems. This e-portfolio documents my learning progression and selected work for <strong>SCST1133 Data Engineering Ecosystem</strong>.</p>
+                    <div class="profile-meta">
+                        <span class="pill">Programme: Computing / Data Engineering</span>
+                        <span class="pill">Focus: Data Pipelines &amp; Governance</span>
+                    </div>
+                    <div class="profile-links">
+                        <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer" class="link-chip">GitHub Profile &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-      <article class="artifact-item">
-        <h3>Design Thinking &amp; Figma Project</h3>
-        <p>Describe the problem, your idea, your personal contribution, and link to your prototype.</p>
-      </article>
+        <!-- 2. Learning Journey -->
+        <section id="journey" class="content-card">
+            <div class="card-header">
+                <h2>Learning Journey</h2>
+            </div>
+            <p>My learning progression across SCST1133 connects foundational computing concepts to responsible data engineering practice:</p>
+            <div class="theme-grid">
+                <div class="theme-item">
+                    <h3>Foundations &amp; Landscape</h3>
+                    <p>Computing concepts, digital tools, and how data engineering fits into modern data systems.</p>
+                </div>
+                <div class="theme-item">
+                    <h3>Ecosystem &amp; Lifecycle</h3>
+                    <p>Industry roles, collaboration, data acquisition, storage, transformation, and serving workflows.</p>
+                </div>
+                <div class="theme-item">
+                    <h3>Responsibility &amp; Innovation</h3>
+                    <p>Data governance, ethics, privacy protection, and emerging design thinking approaches.</p>
+                </div>
+            </div>
+        </section>
 
-      <article class="artifact-item">
-        <h3>Industry Visit</h3>
-        <p>Include approved photographs, observations, report, and professional lessons.</p>
-      </article>
+        <!-- 3. Selected Work & Evidence -->
+        <section id="artifacts" class="content-card">
+            <div class="card-header">
+                <h2>Selected Work &amp; Evidence</h2>
+            </div>
 
-      <article class="artifact-item">
-        <h3>Data Engineering Lifecycle Video &amp; Data Acquisition</h3>
-        <p>Add your video link, storyboard/slides, dataset details, collection method, and data quality notes.</p>
-      </article>
-    </section>
+            <div class="artifacts-grid">
+                <article class="artifact-box">
+                    <span class="tag tag-talk">Industry Talk</span>
+                    <h3>Industry Talk</h3>
+                    <p><strong>Topic &amp; Speaker:</strong> [Add talk title, speaker, and date.]</p>
+                    <p><strong>Key Lessons:</strong> [Summarize takeaways and how they connect to data engineering practice.]</p>
+                    <div class="image-preview">
+                        <img src="images/industry-talk-photo.jpg" alt="Photo from SCST1133 Industry Talk" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="image-fallback">
+                            Add photo at <code>images/industry-talk-poster.jpg</code>
+                        </div>
+                    </div>
+                </article>
 
-    <!-- Section D: Reflection on Artifacts -->
-    <section id="reflection" class="content-card">
-      <div class="card-header">
-        <h2>Reflection on Artifacts</h2>
-      </div>
-      <article class="artifact-item">
-        <h3>Topic 2 Digital Tools · CLO1 / CLO2</h3>
-        <p>
-          <strong>Contribution &amp; Purpose:</strong> Explain what you created and why.<br>
-          <strong>Concept &amp; Tool Applied:</strong> Describe the data engineering concept, tool, or practice you used.<br>
-          <strong>Challenge &amp; Decision:</strong> Explain one meaningful challenge or decision and how you handled it.<br>
-          <strong>CLO Connection:</strong> State how this artifact demonstrates CLO1, CLO2, or CLO3.<br>
-          <strong>Next Improvement:</strong> Identify one specific improvement or next step.
-        </p>
-      </article>
-      <!-- Repeat an <article class="artifact-item"> block for Industry Talk and other major artifacts -->
-    </section>
+                <article class="artifact-box">
+                    <span class="tag">Design Thinking &amp; Figma</span>
+                    <h3>Design Thinking &amp; Figma Prototype</h3>
+                    <p><strong>Problem &amp; Idea:</strong> [Add the problem statement and your proposed solution.]</p>
+                    <p><strong>Contribution:</strong> [Describe your exact role, screens, or features built.]</p>
+                    <a href="#figma-link" class="btn-video">Prototype Link &rarr;</a>
+                </article>
 
-    <!-- Section E: Course Learning Summary -->
-    <section id="summary" class="content-card">
-      <div class="card-header">
-        <h2>Course Learning Summary</h2>
-      </div>
-      <p>
-        Summarise the knowledge and technical skills you gained in SCST1133, how the course changed your
-        understanding of data engineering, and what areas you want to explore next.
-      </p>
-    </section>
+                <article class="artifact-box">
+                    <span class="tag tag-visit">Industry Visit</span>
+                    <h3>Industry Visit</h3>
+                    <p><strong>Organisation:</strong> [Add organisation name and approved photos/notes.]</p>
+                    <p><strong>Observations:</strong> [Describe workflows, tools, and collaboration observed.]</p>
+                </article>
 
-    <!-- Section F: Sources and Acknowledgements -->
-    <section id="sources" class="content-card">
-      <div class="card-header">
-        <h2>Sources &amp; Acknowledgements</h2>
-      </div>
-      <ul>
-        <li>E-Portfolio structure adapted from the SCST1133 Data Engineering E-Portfolio Assignment guide.</li>
-        <li>Official UTM Faculty of Computing logo used without altering proportions or colours.</li>
-        <li>Typography loaded via Google Fonts (Plus Jakarta Sans).</li>
-        <li>Credit any templates, images, or digital/AI tools (e.g., Google Stitch, AI assistants) that supported your work.</li>
-      </ul>
-    </section>
+                <article class="artifact-box">
+                    <span class="tag tag-video">Lifecycle Video</span>
+                    <h3>Data Engineering Lifecycle Video</h3>
+                    <p><strong>Overview:</strong> [Summarize your video/storyboard explaining data ingestion, storage, processing, and serving.]</p>
+                    <a href="#video-link" target="_blank" rel="noopener noreferrer" class="btn-video">Watch Video &rarr;</a>
+                </article>
 
-  </main>
+                <article class="artifact-box">
+                    <span class="tag tag-evidence">Data Acquisition</span>
+                    <h3>Data Acquisition Work</h3>
+                    <p><strong>Dataset &amp; Method:</strong> [Describe dataset source, collection method, tools, and data quality checks.]</p>
+                </article>
 
-  <footer>
-    <p>© 2026 Nurul Izzah · SCST1133 Data Engineering Ecosystem</p>
-  </footer>
+                <article class="artifact-box">
+                    <span class="tag tag-evidence">Other Evidence</span>
+                    <h3>Presentations &amp; Selected Activities</h3>
+                    <p><strong>Details:</strong> [Add slides, demos, lab tasks, or externally hosted work links.]</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. Reflection on Artifacts -->
+        <section id="reflections" class="content-card">
+            <div class="card-header">
+                <h2>Reflection on Artifacts</h2>
+            </div>
+            <p class="section-intro">Click each artifact below to expand its structured reflection (contribution, concept/tool, challenge/decision, CLO alignment, and next improvement).</p>
+
+            <details class="reflection-item" open>
+                <summary>Industry Talk — CLO1</summary>
+                <div class="reflection-body">
+                    <p><strong>Contribution &amp; Learning:</strong> [What you noted and learned from the talk.]</p>
+                    <p><strong>Challenge &amp; Decision:</strong> [How you connected session insights to real engineering constraints.]</p>
+                    <p><strong>CLO Alignment:</strong> [Explain connection to CLO1.]</p>
+                    <p><strong>Next Improvement:</strong> [Follow-up topic or skill to investigate.]</p>
+                </div>
+            </details>
+
+            <details class="reflection-item">
+                <summary>Design Thinking &amp; Figma — CLO1 / CLO3</summary>
+                <div class="reflection-body">
+                    <p><strong>Contribution &amp; Learning:</strong> [What you created and learned.]</p>
+                    <p><strong>Challenge &amp; Decision:</strong> [A challenge or design trade-off and how you resolved it.]</p>
+                    <p><strong>CLO Alignment:</strong> [Explain how this maps to CLO1, CLO2, or CLO3.]</p>
+                    <p><strong>Next Improvement:</strong> [What you would improve next.]</p>
+                </div>
+            </details>
+
+            <details class="reflection-item">
+                <summary>Data Engineering Lifecycle Video &amp; Acquisition — CLO2 / CLO3</summary>
+                <div class="reflection-body">
+                    <p><strong>Contribution &amp; Learning:</strong> [What you built and how lifecycle stages/data quality fit together.]</p>
+                    <p><strong>Challenge &amp; Decision:</strong> [A technical or quality challenge and your decision.]</p>
+                    <p><strong>CLO Alignment:</strong> [Explain connection to CLO2 and/or CLO3.]</p>
+                    <p><strong>Next Improvement:</strong> [Specific improvement for future iterations.]</p>
+                </div>
+            </details>
+        </section>
+
+        <!-- 5. Course Learning Summary -->
+        <section id="summary" class="content-card">
+            <div class="card-header">
+                <h2>Course Learning Summary</h2>
+            </div>
+            <p>[Summarize key knowledge and skills gained in SCST1133, how your understanding of data engineering changed, and what areas you plan to develop next.]</p>
+        </section>
+
+        <!-- 6. Sources and Acknowledgements -->
+        <section id="acknowledgements" class="content-card">
+            <div class="card-header">
+                <h2>Sources &amp; Acknowledgements</h2>
+            </div>
+            <ul class="custom-list">
+                <li><strong>Course Materials:</strong> SCST1133 lecture notes, rubrics, and guidelines (Universiti Teknologi Malaysia).</li>
+                <li><strong>External Assets &amp; Tools:</strong> [List any datasets, images, icons, or templates used with proper credit.]</li>
+                <li><strong>AI &amp; Digital Tools:</strong> [State when and how AI assistants or other digital tools helped draft, format, or refine your work.]</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Nurul Izzah &middot; SCST1133 Data Engineering E-Portfolio</p>
+    </footer>
 
 </body>
 </html>
